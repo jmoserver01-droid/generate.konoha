@@ -1,0 +1,2 @@
+# generate.konoha
+konoha
